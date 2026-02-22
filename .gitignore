@@ -1,0 +1,12 @@
+# Frontend
+expense_frontend/node_modules/
+expense_frontend/dist/
+
+# Backend
+expense_backend/target/
+
+# Logs
+*.log
+
+# VS Code
+.vscode/
